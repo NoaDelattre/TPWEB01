@@ -1,0 +1,7 @@
+span.ingredient {
+  color: #f00;
+}
+
+p span {
+  background: green;
+}
